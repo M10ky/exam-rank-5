@@ -1,8 +1,4 @@
-// ============================================================================
-// searchable_array_bag.cpp  —  FICHIER À RENDRE (partie 1)
-// ============================================================================
 #include "searchable_array_bag.hpp"
-
 // Constructeur par défaut.
 // On appelle explicitement le constructeur de array_bag, qui met data = NULL et size = 0.
 searchable_array_bag::searchable_array_bag() : array_bag()
